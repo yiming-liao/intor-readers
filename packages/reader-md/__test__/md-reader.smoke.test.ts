@@ -1,0 +1,27 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable unicorn/consistent-function-scoping */
+import { describe, it, expect } from "vitest";
+import { mdReader } from "../index";
+
+describe("mdReader (smoke)", () => {
+  it("reads markdown content into Messages", async () => {
+    const fakeReadFile = async () => `
+# Coding is fun
+
+Writing code can be enjoyable.
+`;
+
+    const result = await (mdReader as any)(
+      "/fake/path/article.md",
+      fakeReadFile,
+    );
+
+    expect(result).toEqual({
+      content: `
+# Coding is fun
+
+Writing code can be enjoyable.
+`.trimStart(),
+    });
+  });
+});
