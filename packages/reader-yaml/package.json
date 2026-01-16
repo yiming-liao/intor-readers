@@ -1,6 +1,6 @@
 {
   "name": "@intor/reader-yaml",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Yiming Liao",
   "description": "YAML reader for intor.",
   "license": "MIT",
@@ -32,10 +32,9 @@
   },
   "devDependencies": {
     "@types/node": "^25.0.3",
-    "intor": "2.3.14",
     "tsup": "^8.5.1"
   },
   "peerDependencies": {
-    "intor": "^2.3.0"
+    "intor": "^2.3.23"
   }
 }

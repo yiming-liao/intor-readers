@@ -1,5 +1,6 @@
-import type { Messages, MessagesReader } from "intor";
+import type { MessageObject, MessagesReader } from "intor";
 import fs from "node:fs/promises";
+import { INTOR_MESSAGES_KIND, INTOR_MESSAGES_KIND_KEY } from "intor";
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 
@@ -20,7 +21,7 @@ import remarkGfm from "remark-gfm";
 export const mdReader: MessagesReader = async (
   filePath,
   readFile = fs.readFile,
-): Promise<Messages> => {
+): Promise<MessageObject> => {
   // --------------------------------------------------
   // Read file
   // --------------------------------------------------
@@ -31,5 +32,8 @@ export const mdReader: MessagesReader = async (
   // --------------------------------------------------
   const markdown = await remark().use(remarkGfm).process(raw);
 
-  return { content: markdown.toString() };
+  return {
+    content: markdown.toString(),
+    [INTOR_MESSAGES_KIND_KEY]: INTOR_MESSAGES_KIND.markdown,
+  };
 };

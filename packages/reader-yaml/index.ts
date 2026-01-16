@@ -1,4 +1,4 @@
-import type { Messages, MessagesReader } from "intor";
+import type { MessageObject, MessagesReader } from "intor";
 import fs from "node:fs/promises";
 import { parse } from "yaml";
 
@@ -20,7 +20,7 @@ import { parse } from "yaml";
 export const yamlReader: MessagesReader = async (
   filePath,
   readFile = fs.readFile,
-): Promise<Messages> => {
+): Promise<MessageObject> => {
   // --------------------------------------------------
   // Read file
   // --------------------------------------------------
@@ -29,7 +29,7 @@ export const yamlReader: MessagesReader = async (
   // --------------------------------------------------
   // Parse content
   // --------------------------------------------------
-  const data = parse(raw) as Messages;
+  const data = parse(raw) as MessageObject;
 
   return data;
 };
