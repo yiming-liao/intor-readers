@@ -5,18 +5,9 @@ import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 
 /**
- * Read a Markdown source and return a Messages-like object.
+ * Read a Markdown source and return a MessageObject.
  *
- * The parsed result is exposed under the `content` key.
- *
- * @example
- * ```ts
- * // File: messages/en-US/article.md
- * // Content: ### Coding is fun
- *
- * t("article.content")
- * // => "### Coding is fun"
- * ```
+ * The parsed Markdown content is exposed under the `content` key.
  */
 export const mdReader: MessagesReader = async (
   filePath,
