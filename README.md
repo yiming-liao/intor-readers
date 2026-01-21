@@ -12,3 +12,13 @@ Official readers for **intor**.
 [![License](https://img.shields.io/badge/license-MIT-000000.svg?style=flat&colorA=000000&colorB=000000)](LICENSE)
 
 </div>
+
+<sup>
+    Available Readers
+</sup>
+
+| Reader                                                                                    | Format           | Package              |
+| ----------------------------------------------------------------------------------------- | ---------------- | -------------------- |
+| [**Markdown**](https://github.com/yiming-liao/intor-readers/tree/main/packages/reader-md) | `.md`            | `@intor/reader-md`   |
+| [**YAML**](https://github.com/yiming-liao/intor-readers/tree/main/packages/reader-yaml)   | `.yaml` / `.yml` | `@intor/reader-yaml` |
+| [**TOML**](https://github.com/yiming-liao/intor-readers/tree/main/packages/reader-toml)   | `.toml`          | `@intor/reader-toml` |
