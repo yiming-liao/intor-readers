@@ -3,19 +3,7 @@ import fs from "node:fs/promises";
 import { parse } from "yaml";
 
 /**
- * Read a YAML source and return a Messages-like object.
- *
- * @example
- * ```ts
- * // File: messages/en-US/faq.yaml
- * //
- * // question: Is coding fun?
- * // answer:
- * //   Yes
- *
- * t("faq.question")
- * // => "Is coding fun?"
- * ```
+ * Read a YAML source and return a MessageObject.
  */
 export const yamlReader: MessagesReader = async (
   filePath,
