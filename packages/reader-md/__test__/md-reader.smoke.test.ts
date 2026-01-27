@@ -17,6 +17,7 @@ Writing code can be enjoyable.
     );
 
     expect(result).toEqual({
+      __intor_kind: "markdown",
       content: `
 # Coding is fun
 
