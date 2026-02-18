@@ -1,6 +1,6 @@
 {
   "name": "@intor/reader-json5",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Yiming Liao",
   "description": "JSON5 reader for intor.",
   "license": "MIT",
@@ -35,6 +35,6 @@
     "tsup": "^8.5.1"
   },
   "peerDependencies": {
-    "intor": "^2.3.23"
+    "intor": "^2.4.12"
   }
 }

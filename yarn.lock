@@ -2038,10 +2038,10 @@ intor-translator@1.4.13:
   dependencies:
     rura "^1.0.8"
 
-intor@^2.3.26:
-  version "2.3.26"
-  resolved "https://registry.yarnpkg.com/intor/-/intor-2.3.26.tgz#bf0ed1325182e68cff5a4f81bbe10ca8e6377710"
-  integrity sha512-doPjxGTlprJEu/0IsnyYlfnsmhgRVVKiTgFKQL53mh32ZtaplRGhTe6G9eFqpCzXlHZ59IG2PGxnVYpuLeTf2A==
+intor@^2.4.12:
+  version "2.4.12"
+  resolved "https://registry.yarnpkg.com/intor/-/intor-2.4.12.tgz#a60692af515e1006cbdec1ab864823815ad8886d"
+  integrity sha512-scvGGAEoovpFh9oOvdjkB5g1VtiqTfY4+LJf13iyfH4j49bL2WQhQxfNgQPJMUK9R2Ar5ZtZfPqgqZ6A2Ta7JA==
   dependencies:
     intor-translator "1.4.13"
     logry "2.1.6"

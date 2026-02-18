@@ -1,6 +1,6 @@
 {
   "name": "@intor/reader-md",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": "Yiming Liao",
   "description": "Markdown reader for intor.",
   "license": "MIT",
@@ -28,7 +28,6 @@
     "prepublishOnly": "yarn build"
   },
   "dependencies": {
-    "intor": "^2.3.26",
     "remark": "^15.0.1",
     "remark-gfm": "^4.0.1"
   },
@@ -37,6 +36,6 @@
     "tsup": "^8.5.1"
   },
   "peerDependencies": {
-    "intor": "^2.3.24"
+    "intor": "^2.4.12"
   }
 }

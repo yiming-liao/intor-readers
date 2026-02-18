@@ -1,6 +1,7 @@
-import type { MessageObject, MessagesReader } from "intor";
+import type { MessagesReader } from "intor";
+import type { MessageObject } from "intor-translator";
 import fs from "node:fs/promises";
-import { INTOR_MESSAGES_KIND, INTOR_MESSAGES_KIND_KEY } from "intor";
+import { INTOR_MESSAGES_KIND, INTOR_MESSAGES_KIND_KEY } from "intor/internal";
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 

@@ -1,4 +1,5 @@
-import type { MessageObject, MessagesReader } from "intor";
+import type { MessagesReader } from "intor";
+import type { MessageObject } from "intor-translator";
 import fs from "node:fs/promises";
 import { parse } from "yaml";
 

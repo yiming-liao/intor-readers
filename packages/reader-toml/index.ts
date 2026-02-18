@@ -1,6 +1,6 @@
-import type { MessageObject, MessagesReader } from "intor";
+import type { MessagesReader } from "intor";
+import type { MessageObject } from "intor-translator";
 import fs from "node:fs/promises";
-// eslint-disable-next-line import/no-unresolved
 import { parse } from "@iarna/toml";
 
 /**
